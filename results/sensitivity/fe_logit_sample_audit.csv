@@ -1,0 +1,14 @@
+audit_item,count
+full_rows,20799
+full_vehicles,394
+full_day_clusters,98
+no_variation_vehicles,113
+all_zero_vehicles,113
+all_one_vehicles,0
+no_variation_rows,4944
+retained_rows,15855
+retained_vehicles,281
+retained_day_clusters,98
+design_rows,15855
+design_columns,302
+design_rank,302

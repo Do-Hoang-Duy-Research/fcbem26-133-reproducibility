@@ -1,0 +1,17 @@
+{
+  "folds": 14,
+  "evaluation_trips": 20799,
+  "evaluation_days": 98,
+  "same_fold_ids_by_construction": true,
+  "same_evaluation_trip_ids_by_construction": true,
+  "no_future_leakage_check": true,
+  "maximum_within_fold_budget_discrepancy_minutes": 1.0658141036401503e-14,
+  "budget_tolerance_minutes": 1e-09,
+  "budget_tolerance_pass": true,
+  "moving_block_bootstrap_repetitions": 1999,
+  "moving_block_bootstrap_block_days": 7,
+  "moving_block_bootstrap_seed_exceedance": 20260909,
+  "moving_block_bootstrap_seed_mean_excess": 20260910,
+  "moving_block_bootstrap_deterministic": true,
+  "degenerate_lpm_folds": 0
+}

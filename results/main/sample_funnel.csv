@@ -1,0 +1,7 @@
+stage,trips,days
+raw trips,30124,110
+declared corridor,24122,110
+supported routes,23928,110
+complete rainfall lags,23138,107
+cross-fitted evaluation,20799,98
+post-08:00 sensitivity,13559,98

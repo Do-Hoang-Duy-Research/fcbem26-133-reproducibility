@@ -1,0 +1,19 @@
+{
+  "FE_LOGIT_VARYING_VEHICLE_SAMPLE": {
+    "converged": true,
+    "iterations": 9,
+    "all_coefficients_finite": true,
+    "all_covariance_finite": true,
+    "all_predictions_finite": true,
+    "perfect_separation": false,
+    "full_rank": true,
+    "rank": 302,
+    "design_columns": 302,
+    "max_abs_gradient": 8.649192473342282e-13,
+    "day_clusters": 98,
+    "warnings": [],
+    "optimizer": "newton",
+    "estimator": "statsmodels.Logit_unpenalized",
+    "maxiter": 200
+  }
+}

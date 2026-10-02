@@ -1,0 +1,40 @@
+{
+  "public_examples_environment": {
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "statsmodels": "0.14.6",
+      "patsy": "1.0.3",
+      "matplotlib": "3.10.8",
+      "Pillow": "12.3.0",
+      "openpyxl": "3.1.5"
+    }
+  },
+  "historical_main_analysis_environment": {
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": null,
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "seaborn": "0.13.2",
+      "openpyxl": "3.1.5"
+    },
+    "note": "The exact historical SciPy version was not recorded in the available environment information. The public examples' SciPy version is separately documented and is not asserted to be that historical version."
+  },
+  "historical_post_hoc_sensitivity_environment": {
+    "python": "3.13.5",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "statsmodels": "0.14.6",
+      "openpyxl": "3.1.5"
+    }
+  }
+}

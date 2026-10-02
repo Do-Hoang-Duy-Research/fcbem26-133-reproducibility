@@ -1,0 +1,4 @@
+scope,fold_id,information_set,n,spearman_logit_vs_lpm,top10_overlap,top10_overlap_weighted_fold_mean
+pooled,POOLED,current_weather_oracle,20799,0.9901531627670642,0.8701923076923077,0.9717456719909486
+pooled,POOLED,recovery_aware_oracle,20799,0.9314424674052756,0.8951923076923077,0.8823778142670513
+pooled,POOLED,lag_history_only,20799,0.937365944741412,0.9033653846153846,0.9211420951529444

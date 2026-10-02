@@ -1,0 +1,11 @@
+# Figure captions
+
+**Figure 1. Conceptual framework.** Solid arrows represent hypothesized relationships; the dashed arrow represents statistical adjustment. Operational friction is an unobserved proposed mechanism. The observational specifications do not establish causal mediation.
+
+**Figure 2. Distributed-lag rainfall coefficients.** Linear-probability estimates for 20,799 trips and 98 day clusters with 95% confidence intervals. Each individual coefficient represents +10 mm rainfall at that day or lag. The lag-sum contrast jointly increases rainfall by 10 mm at each of lags 1–3. Values correspond to `core_coefficients.csv`.
+
+**Figure 3. Descriptive event-time dynamics.** Unweighted means of daily tail-risk shares for baseline, event and recovery phases in six event windows. Counts and shares correspond to `event_time_summary.csv`. This is a descriptive summary rather than an estimated causal event study.
+
+**Figure 4. Equal-budget buffer trade-offs.** Panel A shows trip-weighted exceedance rates for four policies at five budget multipliers (20 points), from `policy_frontier.csv`. Lines connect descriptive points; full-frontier uncertainty is unavailable. Panel B shows mean paired daily exceedance differences relative to fixed buffering at the reference budget, with 95% seven-day moving-block bootstrap intervals from `policy_summary.csv` (1,999 repetitions). These differences are equally weighted across days and are not the subtraction of the trip-weighted levels in Panel A. All three Panel B intervals include zero. Same-day rainfall policies are retrospective oracles.
+
+**Figure 5. Robustness and falsification checks.** Panels A and B report probability contrasts in percentage points; Panel C reports the log-driving-time contrast on its own scale (100 times the coefficient, an approximate percentage change). Points and intervals come from `robustness_results.csv` and `falsification_results_public.csv`. Intervals are 95% coefficient confidence intervals. Future leads are individual +10 mm coefficients; other displayed coefficients are joint +10 mm-at-each-lag contrasts. Circular-shift bounds are a null-reference quantile range, reported separately in the table and not plotted as coefficient confidence intervals.

@@ -1,0 +1,3 @@
+contrast,max_absolute_difference,all_within_1e_10,repetitions
+current_rain_equals_zero,1.5871748360041238e-12,True,199
+lag1_plus_lag2_plus_lag3_equals_zero,1.9539925233402758e-13,True,199

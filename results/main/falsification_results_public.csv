@@ -1,0 +1,11 @@
+check,variant,estimate,standard_error,p_value,lower_bound,upper_bound,n,n_unit,interval_type,interval_level,standard_error_type
+future lead,t+1,-0.0040746267441225,0.0092574022754408,0.660840369411613,-0.0224554159727994,0.0143061624845544,20186,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+future lead,t+2,0.0018589704175672,0.0092595474276799,0.8413179938213312,-0.0165260780611669,0.0202440188963015,20186,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+future lead,t+3,0.00458857899081,0.0066098307213982,0.4892656674310155,-0.0085353948532962,0.0177125528349163,20186,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+leave one event window out,event 1,0.1444703056268247,0.0115047509912314,1.174457331282392e-21,0.1216208771032099,0.1673197341504395,19756,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+leave one event window out,event 2,0.1399570591092541,0.0116859432713187,2.5101797047905806e-20,0.1167408931280167,0.1631732250904916,19380,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+leave one event window out,event 3,0.152733749790618,0.0141817603517504,8.358285211719247e-18,0.1245548940501871,0.180912605531049,19078,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+leave one event window out,event 4,0.1315864344971199,0.0098954707186288,7.334213467374352e-23,0.1119243449576163,0.1512485240366236,19106,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+leave one event window out,event 5,0.1487765689027886,0.0134502427616789,1.833848352628983e-18,0.1220553140418759,0.1754978237637014,19329,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+leave one event window out,event 6,0.1566542619945375,0.012579184213133,2.7648395566588248e-21,0.1316635169754832,0.1816450070135917,19307,trips,coefficient_confidence_interval,0.95,coefficient_standard_error
+circular shift randomization,all admissible offsets,0.1466336032213609,0.0277714706947977,0.0116279069767441,-0.0559900239117783,0.051599107083523,85,admissible_offsets,null_reference_quantile_range,0.95,shift_distribution_sample_sd

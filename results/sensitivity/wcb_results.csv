@@ -1,0 +1,3 @@
+contrast,main_estimate,main_cr1_standard_error,main_cr1_t_statistic,wcb_repetitions,wcb_p_value,clusters,seed,cluster_size_min,cluster_size_median,cluster_size_max
+current_rain_equals_zero,0.0012660065097416,0.0087562080171266,0.1445838777773887,9999,0.8978,98,20260909,119,218.0,259
+lag1_plus_lag2_plus_lag3_equals_zero,0.1442642470633836,0.0115278089102327,12.514455104761996,9999,0.0001,98,20260909,119,218.0,259

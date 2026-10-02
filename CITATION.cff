@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying study and this software release when referencing these materials."
+type: software
+title: "Reproducibility materials for Recovery Lag in Freight Travel Time Reliability after Adverse Weather and the Limits of Risk-Adaptive Buffering on the Hanoi-Hai Phong Corridor"
+version: 1.0.0
+authors:
+  - family-names: "Đỗ"
+    given-names: "Hoàng Duy"
+  - family-names: "Phạm"
+    given-names: "Thị Lan"
+abstract: "Analysis code, wholly synthetic examples, tests and non-identifying aggregate results for the accompanying freight travel-time reliability study. Confidential operational data are not distributed."
